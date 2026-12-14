@@ -15,5 +15,6 @@ At **ZynDesk**, we build fast, reliable, and easy-to-use tools that help Discord
 
 ### 🔗 Official Links
 * **Website:** [zyndesk.com](https://zyndesk.com)
+* **Discord Community:** [discord.gg/sy9MgsU7Sb](https://discord.gg/sy9MgsU7Sb)
 * **Trustpilot Reviews:** [trustpilot.com/review/zyndesk.com](https://www.trustpilot.com/review/zyndesk.com)
 * **Support & Inquiries:** `support@zyndesk.com`
